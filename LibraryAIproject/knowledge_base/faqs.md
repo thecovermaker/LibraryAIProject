@@ -35,8 +35,8 @@ Answer: To print official documents for BMU staff, make photocopies, without cha
 Answer: Prof. Dimie Ogoina
 
 ## Deputy Vice Chancellor
-- Who is the Vice Chancellor or VC of BMU?
-Answer: Dr. Aloysius 
+- Who is the Deputy Vice Chancellor (DVC) of BMU?
+Answer: Prof. Ligha Aloysius Ebi (Administration and Academics). The Deputy Vice Chancellor for Sampou Campus is Prof. Godwill A. Ziriki.
 
 ## Registrar
 - Who is the registrar of BMU?
