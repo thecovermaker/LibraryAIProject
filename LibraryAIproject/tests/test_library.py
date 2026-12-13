@@ -54,6 +54,8 @@ def test_never_borrowed_book_can_be_recommended(db):
     ("how can I apply for admission", "Admission"),
     ("when is the library open", "Library"),
     ("where do I get past questions", "Library"),
+    ("how do I contact the librarian", "Library"),
+    ("library email", "Library"),
     ("who is the VC", "Vice Chancellor"),
     ("who is the DVC", "Deputy Vice Chancellor"),
     ("name of the registrar", "Registrar"),
